@@ -1,3 +1,4 @@
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 # 📊 BCG X: Multi-Channel Ad Campaign Performance Analysis
 
 ## 📌 Project Overview
